@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.app {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+.book-card {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.book-cover {
+  width: 120px;
+  height: 180px;
+  background: #eee;
+}
+
+.book-info h3 {
+  margin: 0 0 8px;
+}
+
+.book-desc {
+  color: #444;
+  margin: 8px 0;
+}
+
+.book-price {
+  font-weight: bold;
+}
+
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.star {
+  font-size: 24px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #f5b301 var(--fill), #ccc var(--fill));
+  background-clip: text;
+  color: transparent;
+}
+
+.rating-value {
+  margin-left: 8px;
+  font-size: 14px;
+  color: #555;
+}
