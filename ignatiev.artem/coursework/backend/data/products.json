@@ -1,0 +1,831 @@
+[
+  {
+    "id": 33,
+    "name": "Смартфон Apple iPhone 15 256 ГБ розовый",
+    "image": "iphone-pink.webp",
+    "price": 102099,
+    "rating": 5,
+    "category": "Смартфоны",
+    "color": "Розовый",
+    "release": 99,
+    "description": "Смартфон с дисплеем Super Retina XDR, двойной камерой и разъёмом USB‑C.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Память": "256 ГБ",
+      "Диагональ": "6,1″",
+      "Цвет": "Розовый"
+    },
+    "isHit": true,
+    "hitRank": 4,
+    "isNew": true,
+    "newRank": 4
+  },
+  {
+    "id": 34,
+    "name": "Умный робот-друг Red solution Reddy Air",
+    "image": "reddy-air.webp",
+    "price": 27990,
+    "rating": 4.7,
+    "category": "Умные гаджеты",
+    "color": "Белый",
+    "release": 98,
+    "description": "Интерактивный робот-компаньон для дома. Компактный корпус с экраном и выразительной подсветкой.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Тип": "Интерактивный робот",
+      "Назначение": "Для дома",
+      "Цвет": "Белый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": true,
+    "newRank": 1
+  },
+  {
+    "id": 35,
+    "name": "Часы с GPS трекером Geozon Active Pink (G-W03PNK)",
+    "image": "geozon-pink.webp",
+    "price": 2000,
+    "rating": 4.8,
+    "category": "Умные часы",
+    "color": "Розовый",
+    "release": 97,
+    "description": "Детские умные часы с GPS-трекером и ярким цветным экраном.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Модель": "G-W03PNK",
+      "Навигация": "GPS",
+      "Цвет": "Розовый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": true,
+    "newRank": 2
+  },
+  {
+    "id": 36,
+    "name": "Смарт-часы Samsung Galaxy Watch4 40mm Black (SM-R860N)",
+    "image": "watch4.webp",
+    "price": 15199,
+    "rating": 4,
+    "category": "Умные часы",
+    "color": "Чёрный",
+    "release": 96,
+    "description": "Умные часы с круглым дисплеем и функциями фитнес-трекинга.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Модель": "SM-R860N",
+      "Размер корпуса": "40 мм",
+      "Цвет": "Чёрный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": true,
+    "newRank": 3
+  },
+  {
+    "id": 37,
+    "name": "Смартфон Samsung Galaxy Z Flip5 8/256GB фиолетовый",
+    "image": "samsung-lilac.webp",
+    "price": 94990,
+    "rating": 5,
+    "category": "Смартфоны",
+    "color": "Фиолетовый",
+    "release": 95,
+    "description": "Складной смартфон с двумя экранами. Внешний экран позволяет пользоваться уведомлениями и камерой в сложенном виде.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Экран": "3,4″ / 6,7″",
+      "Память": "8/256 ГБ",
+      "Процессор": "Qualcomm Snapdragon 8 Gen 2",
+      "Цвет": "Фиолетовый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 38,
+    "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, розовая",
+    "image": "yandex-pink.webp",
+    "price": 4990,
+    "rating": 3.6,
+    "category": "Портативная акустика",
+    "color": "Розовый",
+    "release": 94,
+    "description": "Умная колонка с Алисой для музыки, голосовых команд и управления устройствами умного дома.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Мощность": "5 Вт",
+      "Помощник": "Алиса",
+      "Цвет": "Розовый"
+    },
+    "isHit": true,
+    "hitRank": 3,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 39,
+    "name": "Аппаратный ключ аутентификации Yubico YubiKey Security Key NFC USB-A",
+    "image": "yubikey.webp",
+    "price": 10590,
+    "rating": 5,
+    "category": "Аксессуары",
+    "color": "Синий",
+    "release": 93,
+    "description": "Аппаратный ключ для подтверждения входа в аккаунт через USB или NFC.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Подключение": "USB-A, NFC",
+      "Цвет": "Синий"
+    },
+    "isHit": true,
+    "hitRank": 2,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 40,
+    "name": "Шлем виртуальной реальности Pico 4 128GB (PC4-128)",
+    "image": "pico.webp",
+    "price": 49990,
+    "rating": 4.8,
+    "category": "Очки виртуальной реальности",
+    "color": "Белый",
+    "release": 92,
+    "description": "Автономный шлем виртуальной реальности с беспроводными контроллерами.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Память": "128 ГБ",
+      "Модель": "PC4-128",
+      "Цвет": "Белый"
+    },
+    "isHit": true,
+    "hitRank": 1,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 41,
+    "name": "Фитнес-браслет HUAWEI Band 8 (ASK-B19) розовый",
+    "image": "huawei-pink.webp",
+    "price": 2299,
+    "rating": 4.5,
+    "category": "Фитнес браслеты",
+    "color": "Розовый",
+    "release": 91,
+    "description": "Лёгкий фитнес-браслет с цветным экраном для отслеживания активности.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Модель": "ASK-B19",
+      "Тип": "Фитнес-браслет",
+      "Цвет": "Розовый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 1,
+    "name": "Внешний аккумулятор 10000mAh, белый",
+    "image": "image_1.png",
+    "price": 1990,
+    "rating": 4.0,
+    "category": "Аксессуары",
+    "color": "Белый",
+    "release": 49,
+    "description": "Внешний аккумулятор для подзарядки гаджетов в дороге.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Ёмкость": "10 000 мА·ч",
+      "Цвет": "Белый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 2,
+    "name": "Внешний аккумулятор 10000mAh, черный",
+    "image": "image_2.png",
+    "price": 2090,
+    "rating": 4.1,
+    "category": "Аксессуары",
+    "color": "Чёрный",
+    "release": 48,
+    "description": "Внешний аккумулятор для подзарядки гаджетов в дороге.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Ёмкость": "10 000 мА·ч",
+      "Цвет": "Чёрный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 3,
+    "name": "Bluetooth гарнитура, черный",
+    "image": "image_3.png",
+    "price": 2990,
+    "rating": 4.2,
+    "category": "Наушники",
+    "color": "Чёрный",
+    "release": 47,
+    "description": "Беспроводная гарнитура для музыки и звонков.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Подключение": "Bluetooth",
+      "Цвет": "Чёрный"
+    },
+    "isHit": true,
+    "hitRank": 5,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 4,
+    "name": "Bluetooth гарнитура, серый",
+    "image": "image_4.png",
+    "price": 2990,
+    "rating": 4.3,
+    "category": "Наушники",
+    "color": "Серый",
+    "release": 46,
+    "description": "Беспроводная гарнитура для музыки и звонков.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Подключение": "Bluetooth",
+      "Цвет": "Серый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 5,
+    "name": "Беспроводная акустика",
+    "image": "image_5.png",
+    "price": 3990,
+    "rating": 4.4,
+    "category": "Портативная акустика",
+    "color": "Чёрный",
+    "release": 45,
+    "description": "Компактная беспроводная колонка для прослушивания музыки.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Подключение": "Bluetooth",
+      "Цвет": "Чёрный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 6,
+    "name": "Смартфон 256 ГБ фиолетовый",
+    "image": "image_6.png",
+    "price": 43999,
+    "rating": 4.5,
+    "category": "Смартфоны",
+    "color": "Фиолетовый",
+    "release": 44,
+    "description": "Смартфон с камерой и памятью для приложений и фотографий.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Память": "256 ГБ",
+      "Цвет": "Фиолетовый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 7,
+    "name": "Смартфон 256 ГБ черный",
+    "image": "image_7.png",
+    "price": 42999,
+    "rating": 4.6,
+    "category": "Смартфоны",
+    "color": "Чёрный",
+    "release": 43,
+    "description": "Смартфон с камерой и памятью для приложений и фотографий.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Память": "256 ГБ",
+      "Цвет": "Чёрный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 8,
+    "name": "Смартфон 256 ГБ белый",
+    "image": "image_8.png",
+    "price": 44999,
+    "rating": 4.7,
+    "category": "Смартфоны",
+    "color": "Белый",
+    "release": 42,
+    "description": "Смартфон с камерой и памятью для приложений и фотографий.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Память": "256 ГБ",
+      "Цвет": "Белый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 9,
+    "name": "Часы с GPS трекером черные",
+    "image": "image_9.png",
+    "price": 2490,
+    "rating": 4.8,
+    "category": "Умные часы",
+    "color": "Чёрный",
+    "release": 41,
+    "description": "Часы с цветным экраном и функцией определения местоположения.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Навигация": "GPS",
+      "Цвет": "Чёрный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 10,
+    "name": "Часы с GPS трекером синие",
+    "image": "image_10.png",
+    "price": 2590,
+    "rating": 4.9,
+    "category": "Умные часы",
+    "color": "Синий",
+    "release": 40,
+    "description": "Часы с цветным экраном и функцией определения местоположения.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Навигация": "GPS",
+      "Цвет": "Синий"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 11,
+    "name": "Фитнес-браслет ASK-B19 зеленый",
+    "image": "image_11.png",
+    "price": 2299,
+    "rating": 5.0,
+    "category": "Фитнес браслеты",
+    "color": "Зелёный",
+    "release": 39,
+    "description": "Браслет с цветным экраном и отслеживанием активности.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Модель": "ASK-B19",
+      "Цвет": "Зелёный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 12,
+    "name": "Фитнес-браслет ASK-B19 черный",
+    "image": "image_12.png",
+    "price": 2199,
+    "rating": 3.9,
+    "category": "Фитнес браслеты",
+    "color": "Чёрный",
+    "release": 38,
+    "description": "Браслет с цветным экраном и отслеживанием активности.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Модель": "ASK-B19",
+      "Цвет": "Чёрный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 13,
+    "name": "Наушники белые",
+    "image": "image_13.png",
+    "price": 5990,
+    "rating": 4.0,
+    "category": "Наушники",
+    "color": "Белый",
+    "release": 37,
+    "description": "Беспроводные наушники в компактном зарядном футляре.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Подключение": "Bluetooth",
+      "Цвет": "Белый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 14,
+    "name": "Наушники синие",
+    "image": "image_14.png",
+    "price": 6090,
+    "rating": 4.1,
+    "category": "Наушники",
+    "color": "Синий",
+    "release": 36,
+    "description": "Беспроводные наушники в компактном зарядном футляре.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Подключение": "Bluetooth",
+      "Цвет": "Синий"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 15,
+    "name": "Наушники черные",
+    "image": "image_15.png",
+    "price": 6290,
+    "rating": 4.2,
+    "category": "Наушники",
+    "color": "Чёрный",
+    "release": 35,
+    "description": "Беспроводные наушники в компактном зарядном футляре.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Подключение": "Bluetooth",
+      "Цвет": "Чёрный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 16,
+    "name": "Видеокамера для блогера",
+    "image": "image_16.png",
+    "price": 12490,
+    "rating": 4.3,
+    "category": "Аксессуары",
+    "color": "Серый",
+    "release": 34,
+    "description": "Компактная камера для съёмки роликов и блогов.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Назначение": "Видеосъёмка",
+      "Цвет": "Серый"
+    },
+    "isHit": true,
+    "hitRank": 6,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 17,
+    "name": "Микрофон с разъемом Type-C",
+    "image": "image_17.png",
+    "price": 3590,
+    "rating": 4.4,
+    "category": "Аксессуары",
+    "color": "Чёрный",
+    "release": 33,
+    "description": "Микрофон для записи голоса на смартфон.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Разъём": "USB Type-C",
+      "Цвет": "Чёрный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 18,
+    "name": "Чехол-подвеска силиконовый с карабином, красный",
+    "image": "image_18.png",
+    "price": 690,
+    "rating": 4.5,
+    "category": "Аксессуары",
+    "color": "Красный",
+    "release": 32,
+    "description": "Силиконовая подвеска с карабином.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Материал": "Силикон",
+      "Цвет": "Красный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 19,
+    "name": "Чехол-подвеска силиконовый с карабином, белый",
+    "image": "image_19.png",
+    "price": 690,
+    "rating": 4.6,
+    "category": "Аксессуары",
+    "color": "Белый",
+    "release": 31,
+    "description": "Силиконовая подвеска с карабином.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Материал": "Силикон",
+      "Цвет": "Белый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 20,
+    "name": "Чехол-подвеска силиконовый с карабином, серый",
+    "image": "image_20.png",
+    "price": 690,
+    "rating": 4.7,
+    "category": "Аксессуары",
+    "color": "Серый",
+    "release": 30,
+    "description": "Силиконовая подвеска с карабином.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Материал": "Силикон",
+      "Цвет": "Серый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 21,
+    "name": "Чехол-подвеска силиконовый с карабином, желтый",
+    "image": "image_21.png",
+    "price": 690,
+    "rating": 4.8,
+    "category": "Аксессуары",
+    "color": "Жёлтый",
+    "release": 29,
+    "description": "Силиконовая подвеска с карабином.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Материал": "Силикон",
+      "Цвет": "Жёлтый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 22,
+    "name": "Беспроводная акустика, серый",
+    "image": "image_22.png",
+    "price": 1990,
+    "rating": 4.9,
+    "category": "Портативная акустика",
+    "color": "Серый",
+    "release": 28,
+    "description": "Беспроводная колонка для музыки дома и в дороге.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Подключение": "Bluetooth",
+      "Цвет": "Серый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 23,
+    "name": "Беспроводная акустика, голубой",
+    "image": "image_23.png",
+    "price": 2490,
+    "rating": 5.0,
+    "category": "Портативная акустика",
+    "color": "Голубой",
+    "release": 27,
+    "description": "Беспроводная колонка для музыки дома и в дороге.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Подключение": "Bluetooth",
+      "Цвет": "Голубой"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 24,
+    "name": "Беспроводная акустика, бежевый",
+    "image": "image_24.png",
+    "price": 2490,
+    "rating": 3.9,
+    "category": "Портативная акустика",
+    "color": "Бежевый",
+    "release": 26,
+    "description": "Беспроводная колонка для музыки дома и в дороге.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Подключение": "Bluetooth",
+      "Цвет": "Бежевый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 25,
+    "name": "Умная лампа",
+    "image": "image_25.png",
+    "price": 990,
+    "rating": 4.0,
+    "category": "Умные гаджеты",
+    "color": "Оранжевый",
+    "release": 25,
+    "description": "Лампа с цветной подсветкой для умного дома.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Тип": "Умная лампа",
+      "Цвет": "Оранжевый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 26,
+    "name": "Аппаратный ключ аутентификации NFC",
+    "image": "image_26.png",
+    "price": 10990,
+    "rating": 4.1,
+    "category": "Аксессуары",
+    "color": "Чёрный",
+    "release": 24,
+    "description": "Ключ для дополнительного подтверждения входа в аккаунт.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Подключение": "NFC",
+      "Цвет": "Чёрный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 27,
+    "name": "Аппаратный криптокошелек",
+    "image": "image_27.png",
+    "price": 14990,
+    "rating": 4.2,
+    "category": "Аксессуары",
+    "color": "Чёрный",
+    "release": 23,
+    "description": "Аппаратный кошелёк для хранения ключей доступа.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Тип": "Криптокошелёк",
+      "Цвет": "Чёрный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 28,
+    "name": "Очки виртуальной реальности, смартфоны до 6,5″",
+    "image": "image_28.png",
+    "price": 2990,
+    "rating": 4.3,
+    "category": "Очки виртуальной реальности",
+    "color": "Чёрный",
+    "release": 22,
+    "description": "Устройство для просмотра контента в виртуальной реальности.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Тип": "Виртуальная реальность",
+      "Цвет": "Чёрный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 29,
+    "name": "Шлем виртуальной реальности 128GB",
+    "image": "image_29.png",
+    "price": 39990,
+    "rating": 4.4,
+    "category": "Очки виртуальной реальности",
+    "color": "Белый",
+    "release": 21,
+    "description": "Устройство для просмотра контента в виртуальной реальности.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Тип": "Виртуальная реальность",
+      "Цвет": "Белый"
+    },
+    "isHit": true,
+    "hitRank": 7,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 30,
+    "name": "Умный чемодан-скутер серый",
+    "image": "image_30.png",
+    "price": 89990,
+    "rating": 4.5,
+    "category": "Электротранспорт",
+    "color": "Серый",
+    "release": 20,
+    "description": "Чемодан со встроенным электроприводом.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Тип": "Чемодан-скутер",
+      "Цвет": "Серый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 31,
+    "name": "Умный чемодан-скутер черный",
+    "image": "image_31.png",
+    "price": 91990,
+    "rating": 4.6,
+    "category": "Электротранспорт",
+    "color": "Чёрный",
+    "release": 19,
+    "description": "Чемодан со встроенным электроприводом.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Тип": "Чемодан-скутер",
+      "Цвет": "Чёрный"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  },
+  {
+    "id": 32,
+    "name": "Дыхательный тренажер",
+    "image": "image_32.png",
+    "price": 2990,
+    "rating": 4.7,
+    "category": "Умные гаджеты",
+    "color": "Розовый",
+    "release": 18,
+    "description": "Компактный дыхательный тренажёр.",
+    "specs": {
+      "Гарантия": "1 год",
+      "Тип": "Дыхательный тренажёр",
+      "Цвет": "Розовый"
+    },
+    "isHit": false,
+    "hitRank": 0,
+    "isNew": false,
+    "newRank": 0
+  }
+]
