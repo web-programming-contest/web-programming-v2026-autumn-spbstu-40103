@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 20px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 1000px;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+input,
+button {
+  font: inherit;
+  max-width: 100%;
+}
+
+input {
+  width: 220px;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: wait;
+}
+
+form,
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+}
+
+.movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 12px;
+}
+
+.movie {
+  border: 1px solid #999;
+  padding: 12px;
+  min-width: 0;
+}
+
+.movie h2 {
+  margin-top: 0;
+}
+
+.movie li {
+  margin-bottom: 6px;
+}
+
+.movie li button {
+  margin-left: 8px;
+}
+
+.movie,
+.query-result,
+.status {
+  overflow-wrap: anywhere;
+}
+
+.error {
+  color: #a12720;
+}
+
+:focus-visible {
+  outline: 2px solid #245ca6;
+  outline-offset: 2px;
+}
