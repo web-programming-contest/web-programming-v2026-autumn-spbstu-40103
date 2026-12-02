@@ -1,0 +1,47 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 20px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+.book-tree {
+  max-width: 700px;
+  overflow-wrap: anywhere;
+}
+
+.book-tree ul {
+  list-style: none;
+  padding-left: 20px;
+  margin: 4px 0;
+}
+
+.book-tree > ul {
+  padding-left: 0;
+}
+
+.book-tree li {
+  margin: 4px 0;
+}
+
+summary {
+  cursor: pointer;
+  padding: 2px 0;
+}
+
+summary:focus-visible {
+  outline: 2px solid #245ca6;
+  outline-offset: 2px;
+}
+
+.book {
+  padding-left: 4px;
+}
