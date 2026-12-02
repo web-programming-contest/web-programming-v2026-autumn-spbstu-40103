@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ЛР 4 — вариант 28</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Фильмы</h1>
+      <form id="movie-form" data-testid="entity-form">
+        <label>Название <input type="text" name="title" required /></label>
+        <label>Режиссёр <input type="text" name="director" required /></label>
+        <button type="submit">Добавить фильм</button>
+      </form>
+      <p
+        id="status"
+        class="status"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+      ></p>
+      <section
+        id="movies"
+        class="movies"
+        data-testid="entity-list"
+        aria-label="Список фильмов"
+      ></section>
+      <section aria-labelledby="queries-heading">
+        <h2 id="queries-heading">Выборки</h2>
+        <div id="queries" class="controls">
+          <button type="button" data-query="directors">По режиссёрам</button>
+          <button type="button" data-query="actors">Уникальные актёры</button>
+          <button type="button" data-query="sizes">По числу актёров</button>
+          <button type="button" data-query="titles">Названия фильмов</button>
+        </div>
+        <form id="search-form">
+          <label>Актёр <input type="text" name="actor" required /></label>
+          <button type="submit">Найти фильмы</button>
+        </form>
+        <div id="query-result" class="query-result" aria-live="polite"></div>
+      </section>
+    </main>
+  </body>
+</html>
