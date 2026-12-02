@@ -1,0 +1,23 @@
+body {
+  margin: 20px;
+  font-family: Arial, sans-serif;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+input {
+  width: 240px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.result {
+  overflow-wrap: anywhere;
+}
+
+.result-error {
+  color: #a12720;
+}
