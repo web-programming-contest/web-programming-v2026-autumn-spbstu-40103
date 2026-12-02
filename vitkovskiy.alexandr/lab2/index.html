@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ЛР 2 — вариант 28</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <main>
+      <form id="calculator-form" novalidate>
+        <input
+          id="expression"
+          name="expression"
+          type="text"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="Математическое выражение"
+        />
+        <button type="submit">Вычислить</button>
+      </form>
+      <p
+        id="result"
+        class="result"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+      ></p>
+    </main>
+  </body>
+</html>
