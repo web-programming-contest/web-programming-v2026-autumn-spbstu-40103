@@ -1,0 +1,136 @@
+[
+  {
+    "id": 4,
+    "date": "2026-10-23T10:46:05.666Z",
+    "items": [
+      {
+        "id": 20,
+        "name": "Чехол-подвеска силиконовый с карабином, серый",
+        "price": 390,
+        "quantity": 4,
+        "image": "image_20.png"
+      }
+    ],
+    "itemCount": 4,
+    "total": 1560,
+    "customer": {
+      "email": "leha512832@gmail.com",
+      "phone": "1234567788",
+      "delivery": "delivery",
+      "address": "Санкт-Петербург",
+      "payment": "card",
+      "giftWrap": true
+    }
+  },
+  {
+    "id": 3,
+    "date": "2026-10-21T14:14:17.107Z",
+    "items": [
+      {
+        "id": 16,
+        "name": "Видеокамера для блогера",
+        "price": 18990,
+        "quantity": 1,
+        "image": "image_16.png"
+      },
+      {
+        "id": 25,
+        "name": "Умная лампа",
+        "price": 1690,
+        "quantity": 1,
+        "image": "image_25.png"
+      },
+      {
+        "id": 29,
+        "name": "Шлем виртуальной реальности 128GB",
+        "price": 49990,
+        "quantity": 2,
+        "image": "image_29.png"
+      }
+    ],
+    "itemCount": 4,
+    "total": 120660,
+    "customer": {
+      "email": "leha512832@gmail.com",
+      "phone": "4536345634563456",
+      "delivery": "pickup",
+      "address": "",
+      "payment": "card",
+      "giftWrap": false
+    }
+  },
+  {
+    "id": 2,
+    "date": "2026-10-21T13:44:31.950Z",
+    "items": [
+      {
+        "id": 25,
+        "name": "Умная лампа",
+        "price": 1690,
+        "quantity": 1,
+        "image": "image_25.png"
+      },
+      {
+        "id": 29,
+        "name": "Шлем виртуальной реальности 128GB",
+        "price": 49990,
+        "quantity": 1,
+        "image": "image_29.png"
+      }
+    ],
+    "itemCount": 2,
+    "total": 51680,
+    "customer": {
+      "email": "ыфвафыва@mail.ru",
+      "phone": "890982134",
+      "delivery": "pickup",
+      "address": "",
+      "payment": "card",
+      "giftWrap": false
+    }
+  },
+  {
+    "id": 1,
+    "date": "2026-10-21T11:27:48.872Z",
+    "items": [
+      {
+        "id": 5,
+        "name": "Беспроводная акустика",
+        "price": 5990,
+        "quantity": 2,
+        "image": "image_5.png"
+      },
+      {
+        "id": 6,
+        "name": "Смартфон 256 ГБ фиолетовый",
+        "price": 32990,
+        "quantity": 1,
+        "image": "image_6.png"
+      },
+      {
+        "id": 9,
+        "name": "Часы с GPS трекером черные",
+        "price": 4990,
+        "quantity": 1,
+        "image": "image_9.png"
+      },
+      {
+        "id": 21,
+        "name": "Чехол-подвеска силиконовый с карабином, желтый",
+        "price": 390,
+        "quantity": 1,
+        "image": "image_21.png"
+      }
+    ],
+    "itemCount": 5,
+    "total": 50350,
+    "customer": {
+      "email": "kjdhskjhfksjhf@gmail.com",
+      "phone": "89005642345",
+      "delivery": "pickup",
+      "address": "",
+      "payment": "card",
+      "giftWrap": false
+    }
+  }
+]

@@ -1,0 +1,172 @@
+/* Match the supplied Gadget Hub UI kit. */
+:root {
+  --purple: #115efb;
+  --purple-dark: #123985;
+  --pale: #f3f6fa;
+  --green: #00d69a;
+  --pink: #ff60c3;
+  --pink-dark: #cf3c9a;
+  --focus: #85aaff;
+  --line: #e4e8ef;
+  --muted: #818a98;
+  --ink: #14171d;
+}
+
+/* Shared controls from the UI kit. Keep button state styling after layout rules. */
+.btn {
+  min-height: 48px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font:
+    500 16px/24px Rubik,
+    Arial,
+    sans-serif;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.btn-primary {
+  color: #fff;
+  background: var(--purple);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--purple-dark);
+}
+
+.btn-primary:disabled {
+  color: #fff;
+  background: #82aaff;
+  opacity: 1;
+}
+
+.btn-pink {
+  color: #fff;
+  background: var(--pink);
+}
+
+.btn-pink:hover:not(:disabled) {
+  background: var(--pink-dark);
+}
+
+.btn-pink:disabled {
+  color: #fff;
+  background: #f0a1d2;
+  opacity: 1;
+}
+
+.btn:focus-visible,
+.add-btn:focus-visible,
+.header-action:focus-visible,
+.page-btn:focus-visible,
+.sort-tab:focus-visible,
+.tab:focus-visible,
+.quantity button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.header-inner {
+  gap: 48px;
+}
+
+.header nav {
+  justify-content: flex-end;
+}
+
+.header nav a {
+  gap: 7px;
+  color: #115efb;
+  font-weight: 500;
+}
+
+.header nav a.active:after {
+  display: none;
+}
+
+.header-action {
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #115efb;
+  font-weight: 500;
+}
+
+.header-action.active {
+  background: #f1f5fb;
+}
+
+.header-action img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.header-action#logout-btn {
+  border: 0;
+  font-size: 14px;
+}
+
+.brand {
+  color: #115efb;
+}
+
+.brand-light {
+  color: #14171d;
+}
+
+.brand-mark {
+  display: none;
+  background: transparent;
+  color: #115efb;
+  border-radius: 0;
+  width: auto;
+  height: auto;
+  font-size: inherit;
+  letter-spacing: inherit;
+}
+
+.catalog-layout {
+  grid-template-columns: minmax(0, 1fr) 270px;
+}
+
+.catalog-layout > .filters {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.catalog-layout > section {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.footer {
+  background: #123985;
+  border-top: 0;
+  color: #fff;
+}
+
+.footer .brand-light,
+.footer-contact a {
+  color: #fff;
+}
+
+.footer p,
+.footer-contact span,
+.copyright {
+  color: #d7e2fa;
+}
+
+.copyright {
+  border-color: #ffffff30;
+}
