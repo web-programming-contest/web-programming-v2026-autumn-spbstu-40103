@@ -230,22 +230,22 @@
   outline: none;
 }
 
-.price-slider :where(input:focus-visible::-webkit-slider-thumb) {
+.price-slider :where(input:focus-visible)::-webkit-slider-thumb {
   outline: 3px solid #85aaff;
   outline-offset: 2px;
 }
 
-.price-slider :where(input:focus-visible::-moz-range-thumb) {
+.price-slider :where(input:focus-visible)::-moz-range-thumb {
   outline: 3px solid #85aaff;
   outline-offset: 2px;
 }
 
-.price-slider :where(input::-webkit-slider-thumb) {
+.price-slider :where(input)::-webkit-slider-thumb {
   position: relative;
   z-index: 3;
 }
 
-.price-slider :where(input::-moz-range-thumb) {
+.price-slider :where(input)::-moz-range-thumb {
   position: relative;
   z-index: 3;
 }

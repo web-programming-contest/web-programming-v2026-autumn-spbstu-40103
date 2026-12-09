@@ -9,9 +9,13 @@ function rangeTrack({minimum, maximum}) {
 
 export default function PriceFilter({value, onChange}) {
   const minimum =
-    value.min === '' || value.min === null ? 0 : Number(value.min);
+    value.min === undefined || value.min === '' || value.min === null
+      ? 0
+      : Number(value.min);
   const maximum =
-    value.max === '' || value.max === null ? 100000 : Number(value.max);
+    value.max === undefined || value.max === '' || value.max === null
+      ? 100000
+      : Number(value.max);
   const update = (key, next) => onChange({...value, [key]: next});
 
   return (
