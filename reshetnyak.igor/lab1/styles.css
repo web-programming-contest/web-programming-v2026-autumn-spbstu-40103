@@ -1,0 +1,31 @@
+:root {
+  --text-color: #222;
+}
+
+body {
+  margin: 0;
+  color: var(--text-color);
+  font-size: 1.25rem;
+  line-height: 1.8;
+}
+
+.page {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.text {
+  margin: 0 0 1.5rem;
+}
+
+.line-border {
+  border-bottom: 1px solid currentcolor;
+}
+
+.line-gradient {
+  background-image: linear-gradient(currentcolor, currentcolor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 1px;
+}
