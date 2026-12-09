@@ -1,0 +1,46 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.cards-wrapper {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+}
+
+.product-card,
+.product-img,
+.product-name,
+.product-desc {
+  padding: 10px;
+}
+
+.product-card {
+  width: 220px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.product-img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.product-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.product-desc {
+  font-size: 14px;
+  margin: 0;
+}
