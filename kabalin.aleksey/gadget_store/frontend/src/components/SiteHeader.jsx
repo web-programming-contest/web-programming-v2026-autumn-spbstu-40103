@@ -18,7 +18,7 @@ export default function SiteHeader({route, isLoggedIn, count, onLogout}) {
             <img src="/assets/images/icons/catalog.svg" alt="" /> Каталог
           </a>
         </nav>
-        <div id="header-actions">
+        <div className="header-actions">
           {isLoggedIn ? (
             <>
               <a
@@ -29,7 +29,7 @@ export default function SiteHeader({route, isLoggedIn, count, onLogout}) {
                 {count > 0 && <b className="cart-count">{count}</b>}
               </a>
               <button
-                className="header-action"
+                className="header-action logout-btn"
                 type="button"
                 onClick={onLogout}
               >

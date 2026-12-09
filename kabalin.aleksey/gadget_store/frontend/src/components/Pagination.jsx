@@ -1,5 +1,7 @@
 export default function Pagination({page, pages, onChange}) {
-  if (pages < 2) return <div className="pagination" />;
+  if (pages < 2) {
+    return <div className="pagination" />;
+  }
   const numbers =
     pages <= 3
       ? Array.from({length: pages}, (_, index) => index + 1)

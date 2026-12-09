@@ -37,23 +37,19 @@
   background: var(--purple);
 }
 
-.btn-primary:hover:not(:disabled) {
-  background: var(--purple-dark);
-}
-
 .btn-primary:disabled {
   color: #fff;
   background: #82aaff;
   opacity: 1;
 }
 
+.btn-primary:hover:not(:disabled) {
+  background: var(--purple-dark);
+}
+
 .btn-pink {
   color: #fff;
   background: var(--pink);
-}
-
-.btn-pink:hover:not(:disabled) {
-  background: var(--pink-dark);
 }
 
 .btn-pink:disabled {
@@ -62,9 +58,13 @@
   opacity: 1;
 }
 
+.btn-pink:hover:not(:disabled) {
+  background: var(--pink-dark);
+}
+
 .btn:focus-visible,
 .add-btn:focus-visible,
-.header-action:focus-visible,
+:where(.header-action):focus-visible,
 .page-btn:focus-visible,
 .sort-tab:focus-visible,
 .tab:focus-visible,
@@ -85,13 +85,13 @@
   justify-content: flex-end;
 }
 
-.header nav a {
+.header nav :where(a) {
   gap: 7px;
   color: #115efb;
   font-weight: 500;
 }
 
-.header nav a.active:after {
+.header nav .active::after {
   display: none;
 }
 
@@ -112,7 +112,7 @@
   object-fit: contain;
 }
 
-.header-action#logout-btn {
+.header-action.logout-btn {
   border: 0;
   font-size: 14px;
 }

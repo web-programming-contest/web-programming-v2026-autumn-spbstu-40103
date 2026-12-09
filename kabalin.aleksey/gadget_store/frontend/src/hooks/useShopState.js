@@ -20,10 +20,14 @@ export default function useShopState(showToast) {
     let active = true;
     getGoods()
       .then((data) => {
-        if (active) setGoods(data);
+        if (active) {
+          setGoods(data);
+        }
       })
       .catch((error) => {
-        if (active) setGoodsError(error.message);
+        if (active) {
+          setGoodsError(error.message);
+        }
       });
     return () => {
       active = false;
@@ -35,10 +39,14 @@ export default function useShopState(showToast) {
   }, [cart]);
 
   useEffect(() => {
-    if (!token) return undefined;
+    if (!token) {
+      return undefined;
+    }
     let active = true;
     getOrders(token).catch(() => {
-      if (!active) return;
+      if (!active) {
+        return;
+      }
       setToken('');
       setUser('');
       localStorage.removeItem('gh_token');
@@ -75,8 +83,11 @@ export default function useShopState(showToast) {
       setCart((current) => {
         const next = {...current};
         const quantity = (Number(next[id]) || 0) + change;
-        if (quantity <= 0) delete next[id];
-        else next[id] = Math.min(quantity, 999);
+        if (quantity <= 0) {
+          delete next[id];
+        } else {
+          next[id] = Math.min(quantity, 999);
+        }
         return next;
       });
     },

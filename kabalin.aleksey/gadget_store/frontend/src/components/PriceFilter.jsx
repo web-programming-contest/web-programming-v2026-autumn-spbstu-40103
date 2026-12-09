@@ -1,4 +1,4 @@
-function RangeTrack({minimum, maximum}) {
+function rangeTrack({minimum, maximum}) {
   const start = (Math.max(0, Math.min(minimum, maximum)) / 100000) * 100;
   const end = (Math.min(100000, Math.max(minimum, maximum)) / 100000) * 100;
   return {
@@ -8,9 +8,10 @@ function RangeTrack({minimum, maximum}) {
 }
 
 export default function PriceFilter({value, onChange}) {
-  const minimum = value.min === '' || value.min == null ? 0 : Number(value.min);
+  const minimum =
+    value.min === '' || value.min === null ? 0 : Number(value.min);
   const maximum =
-    value.max === '' || value.max == null ? 100000 : Number(value.max);
+    value.max === '' || value.max === null ? 100000 : Number(value.max);
   const update = (key, next) => onChange({...value, [key]: next});
 
   return (
@@ -42,7 +43,7 @@ export default function PriceFilter({value, onChange}) {
           onChange={(event) => update('max', event.target.value)}
         />
       </div>
-      <div className="price-slider" style={RangeTrack({minimum, maximum})}>
+      <div className="price-slider" style={rangeTrack({minimum, maximum})}>
         <input
           type="range"
           min="0"

@@ -8,36 +8,45 @@ const PAGE_SIZE = 9;
 
 function sortProducts(products, sort) {
   const list = [...products];
-  if (sort === 'price-asc')
+  if (sort === 'price-asc') {
     return list.sort((a, b) => a.price - b.price || b.id - a.id);
-  if (sort === 'price-desc')
+  }
+  if (sort === 'price-desc') {
     return list.sort((a, b) => b.price - a.price || b.id - a.id);
-  if (sort === 'rating-desc')
+  }
+  if (sort === 'rating-desc') {
     return list.sort((a, b) => b.rating - a.rating || b.id - a.id);
-  if (sort === 'new-asc') return list.sort((a, b) => a.id - b.id);
+  }
+  if (sort === 'new-asc') {
+    return list.sort((a, b) => a.id - b.id);
+  }
   return list.sort((a, b) => Number(b.isNew) - Number(a.isNew) || b.id - a.id);
 }
 
 function matchesFilters(product, filters) {
   if (
     filters.min !== '' &&
-    filters.min != null &&
+    filters.min !== null &&
     product.price < Number(filters.min)
-  )
+  ) {
     return false;
+  }
   if (
     filters.max !== '' &&
-    filters.max != null &&
+    filters.max !== null &&
     product.price > Number(filters.max)
-  )
+  ) {
     return false;
+  }
   if (
     filters.categories?.length &&
     !filters.categories.includes(product.category)
-  )
+  ) {
     return false;
-  if (filters.colors?.length && !filters.colors.includes(product.color))
+  }
+  if (filters.colors?.length && !filters.colors.includes(product.color)) {
     return false;
+  }
   return true;
 }
 
@@ -89,13 +98,13 @@ export default function CatalogPage({
   function applyFilters(event) {
     event.preventDefault();
     const min =
-      draft.min === '' || draft.min == null ? undefined : Number(draft.min);
+      draft.min === '' || draft.min === null ? undefined : Number(draft.min);
     const max =
-      draft.max === '' || draft.max == null ? undefined : Number(draft.max);
+      draft.max === '' || draft.max === null ? undefined : Number(draft.max);
     if (
-      (min != null && (!Number.isFinite(min) || min < 0)) ||
-      (max != null && (!Number.isFinite(max) || max < 0)) ||
-      (min != null && max != null && min > max)
+      (min !== null && (!Number.isFinite(min) || min < 0)) ||
+      (max !== null && (!Number.isFinite(max) || max < 0)) ||
+      (min !== null && max !== null && min > max)
     ) {
       showToast('Проверьте диапазон цен', true);
       return;
@@ -170,7 +179,7 @@ export default function CatalogPage({
             </button>
           </div>
         </div>
-        <span id="result-count" className="subtle" aria-live="polite">
+        <span className="result-count subtle" aria-live="polite">
           Найдено товаров: {products.length}
         </span>
       </div>

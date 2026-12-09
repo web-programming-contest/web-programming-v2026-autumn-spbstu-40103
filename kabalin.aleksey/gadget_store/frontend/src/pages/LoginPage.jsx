@@ -15,7 +15,9 @@ export default function LoginPage({onLogin, showToast}) {
     event.preventDefault();
     setSubmitted(true);
     setServerError('');
-    if (!form.username.trim() || !form.password) return;
+    if (!form.username.trim() || !form.password) {
+      return;
+    }
     setPending(true);
     try {
       await onLogin({username: form.username.trim(), password: form.password});

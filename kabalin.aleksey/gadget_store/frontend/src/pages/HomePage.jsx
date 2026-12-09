@@ -71,7 +71,9 @@ export default function HomePage({
     const products = goods.filter((product) =>
       key === 'hits' ? product.isHit : product.isNew,
     );
-    if (!products.length) return;
+    if (!products.length) {
+      return;
+    }
     setIndices((current) => ({
       ...current,
       [key]: (current[key] + direction + products.length) % products.length,

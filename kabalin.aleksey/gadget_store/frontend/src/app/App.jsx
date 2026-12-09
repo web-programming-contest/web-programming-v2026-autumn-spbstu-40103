@@ -22,11 +22,13 @@ export default function App() {
   const shop = useShopState(showToast);
 
   useEffect(() => {
-    if (['catalog', 'cart'].includes(route) && !shop.isLoggedIn)
+    if (['catalog', 'cart'].includes(route) && !shop.isLoggedIn) {
       location.hash = '/login';
-    else if (route === 'login' && shop.isLoggedIn) location.hash = '/';
-    else if (!['home', 'catalog', 'cart', 'login'].includes(route))
+    } else if (route === 'login' && shop.isLoggedIn) {
       location.hash = '/';
+    } else if (!['home', 'catalog', 'cart', 'login'].includes(route)) {
+      location.hash = '/';
+    }
   }, [route, shop.isLoggedIn]);
 
   const openProduct = useCallback((item) => setProduct(item), []);
@@ -79,7 +81,7 @@ export default function App() {
         count={shop.count}
         onLogout={shop.signOut}
       />
-      <main id="app" className={`container page page--${route}`}>
+      <main className={`container page page-${route}`}>
         {shop.goodsError ? (
           <div className="empty-state" role="alert">
             <strong>Не удалось подключиться к серверу</strong>

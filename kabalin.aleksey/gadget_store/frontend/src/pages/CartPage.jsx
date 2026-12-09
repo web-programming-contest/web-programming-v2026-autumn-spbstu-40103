@@ -32,20 +32,22 @@ function EmptyCart() {
 }
 
 function OrderHistory({orders, error}) {
-  if (error)
+  if (error) {
     return (
       <div className="empty-state">
         <strong>Не удалось загрузить историю</strong>
         {error}
       </div>
     );
-  if (!orders.length)
+  }
+  if (!orders.length) {
     return (
       <div className="empty-state">
         <strong>У вас пока нет заказов</strong>После оформления покупки она
         появится здесь.
       </div>
     );
+  }
   return (
     <div className="history-list">
       {orders.map((order) => (
@@ -96,7 +98,9 @@ export default function CartPage({
   );
 
   useEffect(() => {
-    if (tab !== 'history') return undefined;
+    if (tab !== 'history') {
+      return undefined;
+    }
     let active = true;
     getOrders(token)
       .then((data) => {
@@ -106,7 +110,9 @@ export default function CartPage({
         }
       })
       .catch((error) => {
-        if (active) setHistoryError(error.message);
+        if (active) {
+          setHistoryError(error.message);
+        }
       });
     return () => {
       active = false;
@@ -115,7 +121,9 @@ export default function CartPage({
 
   function chooseTab(nextTab) {
     setTab(nextTab);
-    if (nextTab === 'cart') setSuccess(null);
+    if (nextTab === 'cart') {
+      setSuccess(null);
+    }
   }
 
   function updateForm(key, value) {
@@ -125,7 +133,9 @@ export default function CartPage({
 
   function askDelete(ids, message) {
     const existing = ids.filter((id) => Number(cart[id]) > 0);
-    if (!existing.length) return;
+    if (!existing.length) {
+      return;
+    }
     setDialog({ids: existing, message});
   }
 
@@ -152,14 +162,22 @@ export default function CartPage({
   function submitOrder(event) {
     event.preventDefault();
     const nextErrors = {};
-    if (!form.phone.trim()) nextErrors.phone = 'Заполните обязательное поле';
-    if (form.delivery === 'delivery' && !form.address.trim())
+    if (!form.phone.trim()) {
+      nextErrors.phone = 'Заполните обязательное поле';
+    }
+    if (form.delivery === 'delivery' && !form.address.trim()) {
       nextErrors.address = 'Заполните обязательное поле';
-    if (form.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim()))
+    }
+    if (form.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
       nextErrors.email = 'Введите корректный адрес почты';
+    }
     setErrors(nextErrors);
-    if (Object.keys(nextErrors).length) return;
-    if (!items.length) return;
+    if (Object.keys(nextErrors).length) {
+      return;
+    }
+    if (!items.length) {
+      return;
+    }
 
     setSubmitting(true);
     createOrder(token, {

@@ -116,7 +116,7 @@ button {
   flex: 1;
 }
 
-.header nav a {
+.header nav :where(a) {
   height: 100%;
   display: flex;
   align-items: center;
@@ -124,12 +124,12 @@ button {
   position: relative;
 }
 
-.header nav a:hover,
-.header nav a.active {
+.header nav :where(a:hover),
+.header nav .active {
   color: var(--purple);
 }
 
-.header nav a.active:after {
+.header nav :where(.active)::after {
   content: '';
   position: absolute;
   height: 3px;
@@ -140,7 +140,7 @@ button {
   border-radius: 3px 3px 0 0;
 }
 
-#header-actions {
+.header-actions {
   display: flex;
   align-items: center;
   gap: 22px;
@@ -244,6 +244,11 @@ button {
   border-radius: 12px;
 }
 
+.section-heading a {
+  color: var(--purple);
+  font-weight: 500;
+}
+
 .social a:hover {
   border-color: var(--purple);
 }
@@ -283,11 +288,6 @@ h2 {
   margin: 0 0 22px;
 }
 
-.section-heading a {
-  color: var(--purple);
-  font-weight: 500;
-}
-
 .hero {
   height: 292px;
   border-radius: 18px;
@@ -301,7 +301,7 @@ h2 {
   position: relative;
 }
 
-.hero:after {
+.hero::after {
   content: '';
   position: absolute;
   width: 320px;
@@ -772,6 +772,18 @@ h2 {
   height: 150px;
 }
 
+.cart-item img {
+  width: 82px;
+  height: 78px;
+  object-fit: contain;
+}
+
+.modal-image img {
+  max-width: 90%;
+  max-height: 280px;
+  object-fit: contain;
+}
+
 .catalog-grid .product-photo img {
   max-height: 140px;
 }
@@ -895,7 +907,7 @@ h2 {
   color: var(--purple);
 }
 
-.tab.active:after {
+.tab.active::after {
   content: '';
   position: absolute;
   left: 0;
@@ -933,12 +945,6 @@ h2 {
 
 .cart-item input {
   accent-color: var(--purple);
-}
-
-.cart-item img {
-  width: 82px;
-  height: 78px;
-  object-fit: contain;
 }
 
 .cart-item-name {
@@ -1109,12 +1115,6 @@ h2 {
   background: #fafaff;
   border-radius: 12px;
   min-height: 310px;
-}
-
-.modal-image img {
-  max-width: 90%;
-  max-height: 280px;
-  object-fit: contain;
 }
 
 .modal h2 {

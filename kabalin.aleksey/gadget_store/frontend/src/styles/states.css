@@ -34,9 +34,6 @@
 
 .money-icon {
   background-image: url('/assets/design/icons/money.png');
-}
-
-.money-icon {
   background-size: 72px 72px;
   background-position: center;
 }
@@ -153,29 +150,29 @@
 }
 
 .quantity button:first-child {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  font-size: 20px;
   background: #eceff3;
   color: #115efb;
 }
 
 .quantity button:last-child {
-  background: #115efb;
-  color: #fff;
-}
-
-.quantity button {
   width: 32px;
   height: 32px;
   border-radius: 4px;
   font-size: 20px;
+  background: #115efb;
+  color: #fff;
 }
 
 .quantity button:hover:last-child {
   background: #123985;
 }
 
-.filters .check-label input {
+.filters .check-label :where(input) {
   appearance: none;
-  -webkit-appearance: none;
   width: 20px;
   height: 20px;
   border: 1px solid #d9dde4;
@@ -186,12 +183,12 @@
   flex: none;
 }
 
-.filters .check-label input:checked {
+.filters .check-label :where(input:checked) {
   border-color: #115efb;
   background: #115efb;
 }
 
-.filters .check-label input:checked:after {
+.filters .check-label :where(input:checked)::after {
   content: '';
   width: 6px;
   height: 10px;
@@ -201,11 +198,11 @@
   margin-top: -2px;
 }
 
-.price-slider:before {
+.price-slider::before {
   z-index: 0;
 }
 
-.price-slider:after {
+.price-slider::after {
   content: '';
   position: absolute;
   z-index: 1;
@@ -223,41 +220,40 @@
   pointer-events: none;
 }
 
-.price-slider input {
+.price-slider :where(input) {
   z-index: 2;
   appearance: none;
-  -webkit-appearance: none;
   background: transparent;
 }
 
-.price-slider input:focus-visible {
+.price-slider :where(input:focus-visible) {
   outline: none;
 }
 
-.price-slider input:focus-visible::-webkit-slider-thumb {
+.price-slider :where(input:focus-visible::-webkit-slider-thumb) {
   outline: 3px solid #85aaff;
   outline-offset: 2px;
 }
 
-.price-slider input:focus-visible::-moz-range-thumb {
+.price-slider :where(input:focus-visible::-moz-range-thumb) {
   outline: 3px solid #85aaff;
   outline-offset: 2px;
 }
 
-.price-slider input::-webkit-slider-thumb {
+.price-slider :where(input::-webkit-slider-thumb) {
   position: relative;
   z-index: 3;
 }
 
-.price-slider input::-moz-range-thumb {
+.price-slider :where(input::-moz-range-thumb) {
   position: relative;
   z-index: 3;
 }
 
 /* Cart, checkout and dialog states matched to the supplied page frames. */
 .field.invalid {
-  outline: 2px solid #d94b58 !important;
-  background: #fff7f8 !important;
+  outline: 2px solid #d94b58;
+  background: #fff7f8;
 }
 
 .cart-empty {
@@ -322,7 +318,6 @@
 .cart-selection .check-label input,
 .cart-item > .select-cart {
   appearance: none;
-  -webkit-appearance: none;
   display: grid;
   place-content: center;
   flex: none;
@@ -333,20 +328,13 @@
   cursor: pointer;
 }
 
-.cart-selection .check-label input,
-.cart-item > .select-cart {
-  width: 20px;
-  height: 20px;
-  padding: 0;
-}
-
 .cart-selection .check-label input:checked,
 .cart-item > .select-cart:checked {
   background: #115efb;
 }
 
-.cart-selection .check-label input:checked:after,
-.cart-item > .select-cart:checked:after {
+.cart-selection .check-label input:checked::after,
+.cart-item > .select-cart:checked::after {
   content: '';
   width: 6px;
   height: 10px;

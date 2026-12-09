@@ -3,7 +3,9 @@ export default function ConfirmDialog({message, onCancel, onConfirm}) {
     <div
       className="modal-backdrop"
       onMouseDown={(event) => {
-        if (event.target === event.currentTarget) onCancel();
+        if (event.target === event.currentTarget) {
+          onCancel();
+        }
       }}
     >
       <section
