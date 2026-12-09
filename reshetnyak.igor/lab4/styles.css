@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  background: #f4f6fb;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.message {
+  min-height: 1.5rem;
+  color: #c0392b;
+}
+
+.panel {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: flex-end;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+
+input,
+select {
+  padding: 0.4rem;
+  font-size: 1rem;
+}
+
+.button {
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-radius: 0.25rem;
+  background: #0056ff;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.button-danger {
+  background: #c0392b;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+.card-title {
+  margin-top: 0;
+}
+
+.participants {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.participants:empty::before {
+  content: 'Пока нет участников';
+  margin-left: -1.5rem;
+  color: #777;
+}
