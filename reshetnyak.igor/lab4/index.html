@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Лабораторная работа 4 — Мероприятия</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <h1>Мероприятия</h1>
+      <p class="message" role="status" data-testid="message"></p>
+
+      <section class="panel">
+        <h2>Новое мероприятие</h2>
+        <form class="form" data-testid="entity-form">
+          <label class="field">
+            ID
+            <input name="id" type="number" min="1" required />
+          </label>
+          <label class="field">
+            Название
+            <input name="title" type="text" required />
+          </label>
+          <label class="field">
+            Дата
+            <input name="date" type="date" required />
+          </label>
+          <button class="button" type="submit">Добавить мероприятие</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Участники</h2>
+        <form class="form" data-testid="participant-form">
+          <label class="field">
+            Мероприятие
+            <select name="eventId" required></select>
+          </label>
+          <label class="field">
+            Имя участника
+            <input name="name" type="text" required />
+          </label>
+          <button class="button" type="submit">Добавить участника</button>
+          <button
+            class="button button-danger"
+            type="button"
+            data-testid="remove-participant"
+          >
+            Удалить участника
+          </button>
+        </form>
+      </section>
+
+      <section class="list" data-testid="entity-list"></section>
+    </main>
+
+    <template id="card-template">
+      <article class="card" data-testid="entity-card">
+        <h3 class="card-title">Название</h3>
+        <p>ID: <span class="card-id"></span></p>
+        <p>Дата: <span class="card-date"></span></p>
+        <p>Участники:</p>
+        <ul class="participants"></ul>
+        <p>Количество участников: <span class="card-count"></span></p>
+        <button
+          class="button button-danger"
+          type="button"
+          data-testid="delete-entity"
+        >
+          Удалить мероприятие
+        </button>
+      </article>
+    </template>
+  </body>
+</html>
