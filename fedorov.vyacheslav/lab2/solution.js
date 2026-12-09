@@ -1,6 +1,6 @@
 export function findLongestPalindrome(str) {
   if (!str || str.length < 2) {
-    return str || "";
+    return str || '';
   }
 
   let start = 0;
