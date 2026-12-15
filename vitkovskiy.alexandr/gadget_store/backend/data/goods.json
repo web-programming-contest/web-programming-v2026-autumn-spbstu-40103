@@ -1,0 +1,610 @@
+[
+  {
+    "id": 1,
+    "name": "Внешний аккумулятор 10000mAh, белый",
+    "type": "Аккумуляторы",
+    "color": "Белый",
+    "price": 2490,
+    "rating": 4.7,
+    "popularity": 37,
+    "createdAt": "2026-12-28",
+    "isNew": true,
+    "isHit": false,
+    "description": "Для подзарядки телефона в дороге.",
+    "specifications": {
+      "Ёмкость": "10 000 мА·ч",
+      "Цвет": "Белый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_1.png"
+  },
+  {
+    "id": 2,
+    "name": "Внешний аккумулятор 10000mAh, черный",
+    "type": "Аккумуляторы",
+    "color": "Чёрный",
+    "price": 2490,
+    "rating": 4.3,
+    "popularity": 74,
+    "createdAt": "2026-12-27",
+    "isNew": true,
+    "isHit": false,
+    "description": "Для подзарядки телефона в дороге.",
+    "specifications": {
+      "Ёмкость": "10 000 мА·ч",
+      "Цвет": "Чёрный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_2.png"
+  },
+  {
+    "id": 3,
+    "name": "Bluetooth гарнитура, черный",
+    "type": "Гарнитуры",
+    "color": "Чёрный",
+    "price": 3990,
+    "rating": 5.0,
+    "popularity": 10,
+    "createdAt": "2026-12-26",
+    "isNew": true,
+    "isHit": false,
+    "description": "Полноразмерные наушники для музыки и звонков.",
+    "specifications": {
+      "Подключение": "Bluetooth",
+      "Цвет": "Чёрный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_3.png"
+  },
+  {
+    "id": 4,
+    "name": "Bluetooth гарнитура, серый",
+    "type": "Гарнитуры",
+    "color": "Серый",
+    "price": 3990,
+    "rating": 4.6,
+    "popularity": 47,
+    "createdAt": "2026-12-25",
+    "isNew": true,
+    "isHit": false,
+    "description": "Полноразмерные наушники для музыки и звонков.",
+    "specifications": {
+      "Подключение": "Bluetooth",
+      "Цвет": "Серый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_4.png"
+  },
+  {
+    "id": 5,
+    "name": "Беспроводная акустика",
+    "type": "Акустика",
+    "color": "Чёрный",
+    "price": 4990,
+    "rating": 4.2,
+    "popularity": 84,
+    "createdAt": "2026-12-24",
+    "isNew": true,
+    "isHit": true,
+    "description": "Компактная колонка для дома и поездок.",
+    "specifications": {
+      "Мощность": "5 Вт",
+      "Цвет": "Чёрный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_5.png"
+  },
+  {
+    "id": 6,
+    "name": "Смартфон 256 ГБ фиолетовый",
+    "type": "Смартфоны",
+    "color": "Фиолетовый",
+    "price": 43999,
+    "rating": 4.9,
+    "popularity": 20,
+    "createdAt": "2026-12-23",
+    "isNew": true,
+    "isHit": true,
+    "description": "Смартфон с ярким экраном и вместительной памятью.",
+    "specifications": {
+      "Память": "256 ГБ",
+      "Цвет": "Фиолетовый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_6.png"
+  },
+  {
+    "id": 7,
+    "name": "Смартфон 256 ГБ черный",
+    "type": "Смартфоны",
+    "color": "Чёрный",
+    "price": 43999,
+    "rating": 4.5,
+    "popularity": 57,
+    "createdAt": "2026-12-22",
+    "isNew": true,
+    "isHit": false,
+    "description": "Смартфон с ярким экраном и вместительной памятью.",
+    "specifications": {
+      "Память": "256 ГБ",
+      "Цвет": "Чёрный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_7.png"
+  },
+  {
+    "id": 8,
+    "name": "Смартфон 256 ГБ белый",
+    "type": "Смартфоны",
+    "color": "Белый",
+    "price": 43999,
+    "rating": 4.1,
+    "popularity": 94,
+    "createdAt": "2026-12-21",
+    "isNew": true,
+    "isHit": false,
+    "description": "Смартфон с ярким экраном и вместительной памятью.",
+    "specifications": {
+      "Память": "256 ГБ",
+      "Цвет": "Белый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_8.png"
+  },
+  {
+    "id": 9,
+    "name": "Часы с GPS трекером черные",
+    "type": "Умные часы",
+    "color": "Чёрный",
+    "price": 2000,
+    "rating": 4.8,
+    "popularity": 30,
+    "createdAt": "2026-11-24",
+    "isNew": false,
+    "isHit": true,
+    "description": "Часы с определением местоположения для прогулок.",
+    "specifications": {
+      "Навигация": "GPS",
+      "Цвет": "Чёрный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_9.png"
+  },
+  {
+    "id": 10,
+    "name": "Часы с GPS трекером синие",
+    "type": "Умные часы",
+    "color": "Синий",
+    "price": 2000,
+    "rating": 4.4,
+    "popularity": 67,
+    "createdAt": "2026-11-23",
+    "isNew": false,
+    "isHit": false,
+    "description": "Часы с определением местоположения для прогулок.",
+    "specifications": {
+      "Навигация": "GPS",
+      "Цвет": "Синий",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_10.png"
+  },
+  {
+    "id": 11,
+    "name": "Фитнес-браслет ASK-B19 зеленый",
+    "type": "Фитнес-браслеты",
+    "color": "Зелёный",
+    "price": 2299,
+    "rating": 4.0,
+    "popularity": 3,
+    "createdAt": "2026-11-22",
+    "isNew": false,
+    "isHit": false,
+    "description": "Браслет для подсчёта шагов и контроля сна.",
+    "specifications": {
+      "Модель": "ASK-B19",
+      "Цвет": "Зелёный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_11.png"
+  },
+  {
+    "id": 12,
+    "name": "Фитнес-браслет ASK-B19 черный",
+    "type": "Фитнес-браслеты",
+    "color": "Чёрный",
+    "price": 2299,
+    "rating": 4.7,
+    "popularity": 40,
+    "createdAt": "2026-11-21",
+    "isNew": false,
+    "isHit": true,
+    "description": "Браслет для подсчёта шагов и контроля сна.",
+    "specifications": {
+      "Модель": "ASK-B19",
+      "Цвет": "Чёрный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_12.png"
+  },
+  {
+    "id": 13,
+    "name": "Наушники белые",
+    "type": "Наушники",
+    "color": "Белый",
+    "price": 3490,
+    "rating": 4.3,
+    "popularity": 77,
+    "createdAt": "2026-11-20",
+    "isNew": false,
+    "isHit": false,
+    "description": "Внутриканальные наушники с зарядным футляром.",
+    "specifications": {
+      "Подключение": "Bluetooth",
+      "Цвет": "Белый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_13.png"
+  },
+  {
+    "id": 14,
+    "name": "Наушники синие",
+    "type": "Наушники",
+    "color": "Синий",
+    "price": 3490,
+    "rating": 5.0,
+    "popularity": 13,
+    "createdAt": "2026-11-19",
+    "isNew": false,
+    "isHit": false,
+    "description": "Внутриканальные наушники с зарядным футляром.",
+    "specifications": {
+      "Подключение": "Bluetooth",
+      "Цвет": "Синий",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_14.png"
+  },
+  {
+    "id": 15,
+    "name": "Наушники черные",
+    "type": "Наушники",
+    "color": "Чёрный",
+    "price": 3490,
+    "rating": 4.6,
+    "popularity": 50,
+    "createdAt": "2026-11-18",
+    "isNew": false,
+    "isHit": false,
+    "description": "Внутриканальные наушники с зарядным футляром.",
+    "specifications": {
+      "Подключение": "Bluetooth",
+      "Цвет": "Чёрный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_15.png"
+  },
+  {
+    "id": 16,
+    "name": "Видеокамера для блогера",
+    "type": "Камеры",
+    "color": "Чёрный",
+    "price": 15990,
+    "rating": 4.2,
+    "popularity": 87,
+    "createdAt": "2026-11-17",
+    "isNew": false,
+    "isHit": false,
+    "description": "Компактная камера для записи видеоблогов.",
+    "specifications": {
+      "Видео": "4K",
+      "Цвет": "Чёрный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_16.png"
+  },
+  {
+    "id": 17,
+    "name": "Микрофон с разъемом Type-C",
+    "type": "Микрофоны",
+    "color": "Чёрный",
+    "price": 1990,
+    "rating": 4.9,
+    "popularity": 23,
+    "createdAt": "2026-11-16",
+    "isNew": false,
+    "isHit": false,
+    "description": "Петличный микрофон для записи речи на смартфон.",
+    "specifications": {
+      "Разъём": "USB Type-C",
+      "Цвет": "Чёрный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_17.png"
+  },
+  {
+    "id": 18,
+    "name": "Чехол-подвеска силиконовый с карабином, красный",
+    "type": "Чехлы",
+    "color": "Красный",
+    "price": 590,
+    "rating": 4.5,
+    "popularity": 60,
+    "createdAt": "2026-11-15",
+    "isNew": false,
+    "isHit": false,
+    "description": "Защищает футляр наушников и крепится на сумку.",
+    "specifications": {
+      "Материал": "Силикон",
+      "Цвет": "Красный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_18.png"
+  },
+  {
+    "id": 19,
+    "name": "Чехол-подвеска силиконовый с карабином, белый",
+    "type": "Чехлы",
+    "color": "Белый",
+    "price": 590,
+    "rating": 4.1,
+    "popularity": 97,
+    "createdAt": "2026-11-14",
+    "isNew": false,
+    "isHit": false,
+    "description": "Защищает футляр наушников и крепится на сумку.",
+    "specifications": {
+      "Материал": "Силикон",
+      "Цвет": "Белый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_19.png"
+  },
+  {
+    "id": 20,
+    "name": "Чехол-подвеска силиконовый с карабином, серый",
+    "type": "Чехлы",
+    "color": "Серый",
+    "price": 590,
+    "rating": 4.8,
+    "popularity": 33,
+    "createdAt": "2026-11-13",
+    "isNew": false,
+    "isHit": false,
+    "description": "Защищает футляр наушников и крепится на сумку.",
+    "specifications": {
+      "Материал": "Силикон",
+      "Цвет": "Серый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_20.png"
+  },
+  {
+    "id": 21,
+    "name": "Чехол-подвеска силиконовый с карабином, желтый",
+    "type": "Чехлы",
+    "color": "Жёлтый",
+    "price": 590,
+    "rating": 4.4,
+    "popularity": 70,
+    "createdAt": "2026-11-12",
+    "isNew": false,
+    "isHit": false,
+    "description": "Защищает футляр наушников и крепится на сумку.",
+    "specifications": {
+      "Материал": "Силикон",
+      "Цвет": "Жёлтый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_21.png"
+  },
+  {
+    "id": 22,
+    "name": "Беспроводная акустика, серый",
+    "type": "Акустика",
+    "color": "Серый",
+    "price": 2990,
+    "rating": 4.0,
+    "popularity": 6,
+    "createdAt": "2026-11-11",
+    "isNew": false,
+    "isHit": false,
+    "description": "Портативная колонка с беспроводным подключением.",
+    "specifications": {
+      "Мощность": "3 Вт",
+      "Цвет": "Серый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_22.png"
+  },
+  {
+    "id": 23,
+    "name": "Беспроводная акустика, голубой",
+    "type": "Акустика",
+    "color": "Голубой",
+    "price": 2990,
+    "rating": 4.7,
+    "popularity": 43,
+    "createdAt": "2026-11-10",
+    "isNew": false,
+    "isHit": false,
+    "description": "Портативная колонка с беспроводным подключением.",
+    "specifications": {
+      "Мощность": "3 Вт",
+      "Цвет": "Голубой",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_23.png"
+  },
+  {
+    "id": 24,
+    "name": "Беспроводная акустика, бежевый",
+    "type": "Акустика",
+    "color": "Бежевый",
+    "price": 2990,
+    "rating": 4.3,
+    "popularity": 80,
+    "createdAt": "2026-11-09",
+    "isNew": false,
+    "isHit": false,
+    "description": "Портативная колонка с беспроводным подключением.",
+    "specifications": {
+      "Мощность": "3 Вт",
+      "Цвет": "Бежевый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_24.png"
+  },
+  {
+    "id": 25,
+    "name": "Умная лампа",
+    "type": "Освещение",
+    "color": "Белый",
+    "price": 1190,
+    "rating": 5.0,
+    "popularity": 16,
+    "createdAt": "2026-11-08",
+    "isNew": false,
+    "isHit": false,
+    "description": "Лампа с регулировкой яркости со смартфона.",
+    "specifications": {
+      "Цоколь": "E27",
+      "Цвет": "Белый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_25.png"
+  },
+  {
+    "id": 26,
+    "name": "Аппаратный ключ аутентификации NFC",
+    "type": "Ключи",
+    "color": "Синий",
+    "price": 10590,
+    "rating": 4.6,
+    "popularity": 53,
+    "createdAt": "2026-11-07",
+    "isNew": false,
+    "isHit": true,
+    "description": "Ключ для подтверждения входа в аккаунт.",
+    "specifications": {
+      "Интерфейс": "NFC",
+      "Цвет": "Синий",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_26.png"
+  },
+  {
+    "id": 27,
+    "name": "Аппаратный криптокошелек",
+    "type": "Кошельки",
+    "color": "Чёрный",
+    "price": 8990,
+    "rating": 4.2,
+    "popularity": 90,
+    "createdAt": "2026-11-06",
+    "isNew": false,
+    "isHit": false,
+    "description": "Устройство для автономного хранения ключей.",
+    "specifications": {
+      "Подключение": "USB",
+      "Цвет": "Чёрный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_27.png"
+  },
+  {
+    "id": 28,
+    "name": "Очки виртуальной реальности, смартфоны до 6,5″",
+    "type": "Виртуальная реальность",
+    "color": "Чёрный",
+    "price": 2190,
+    "rating": 4.9,
+    "popularity": 26,
+    "createdAt": "2026-11-05",
+    "isNew": false,
+    "isHit": false,
+    "description": "Очки для просмотра панорамного видео со смартфона.",
+    "specifications": {
+      "Диагональ": "До 6,5″",
+      "Цвет": "Чёрный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_28.png"
+  },
+  {
+    "id": 29,
+    "name": "Шлем виртуальной реальности 128GB",
+    "type": "Виртуальная реальность",
+    "color": "Белый",
+    "price": 49990,
+    "rating": 4.5,
+    "popularity": 63,
+    "createdAt": "2026-11-04",
+    "isNew": false,
+    "isHit": true,
+    "description": "Автономный шлем для виртуальных путешествий и игр.",
+    "specifications": {
+      "Память": "128 ГБ",
+      "Цвет": "Белый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_29.png"
+  },
+  {
+    "id": 30,
+    "name": "Умный чемодан-скутер серый",
+    "type": "Электротранспорт",
+    "color": "Серый",
+    "price": 69900,
+    "rating": 4.1,
+    "popularity": 100,
+    "createdAt": "2026-11-03",
+    "isNew": false,
+    "isHit": false,
+    "description": "Чемодан с выдвижным рулём и электроприводом.",
+    "specifications": {
+      "Объём": "20 л",
+      "Цвет": "Серый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_30.png"
+  },
+  {
+    "id": 31,
+    "name": "Умный чемодан-скутер черный",
+    "type": "Электротранспорт",
+    "color": "Чёрный",
+    "price": 69900,
+    "rating": 4.8,
+    "popularity": 36,
+    "createdAt": "2026-11-02",
+    "isNew": false,
+    "isHit": false,
+    "description": "Чемодан с выдвижным рулём и электроприводом.",
+    "specifications": {
+      "Объём": "20 л",
+      "Цвет": "Чёрный",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_31.png"
+  },
+  {
+    "id": 32,
+    "name": "Дыхательный тренажер",
+    "type": "Тренажёры",
+    "color": "Розовый",
+    "price": 2790,
+    "rating": 4.4,
+    "popularity": 73,
+    "createdAt": "2026-11-01",
+    "isNew": false,
+    "isHit": true,
+    "description": "Компактный тренажёр для дыхательных упражнений.",
+    "specifications": {
+      "Сопротивление": "Регулируемое",
+      "Цвет": "Розовый",
+      "Гарантия": "12 месяцев"
+    },
+    "image": "/assets/goods/image_32.png"
+  }
+]
