@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторная работа 4 — Вариант 7</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Мероприятия</h1>
+
+    <section class="panel">
+      <h2>Создать мероприятие</h2>
+      <form data-testid="entity-form" class="entity-form">
+        <label>
+          ID
+          <input name="id" type="number" required />
+        </label>
+        <label>
+          Название
+          <input name="title" type="text" required />
+        </label>
+        <label>
+          Дата
+          <input name="date" type="date" required />
+        </label>
+        <button type="submit">Добавить мероприятие</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Добавить / удалить участника</h2>
+      <form data-testid="participant-form" class="participant-form">
+        <label>
+          Мероприятие
+          <select name="eventId" data-testid="event-select"></select>
+        </label>
+        <label>
+          Имя участника
+          <input name="name" type="text" required />
+        </label>
+        <button type="button" data-testid="add-participant">
+          Добавить участника
+        </button>
+        <button type="button" data-testid="remove-participant">
+          Удалить участника
+        </button>
+        <button type="submit" class="hidden-submit">Submit</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Список мероприятий</h2>
+      <div data-testid="entity-list" class="entity-list"></div>
+    </section>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

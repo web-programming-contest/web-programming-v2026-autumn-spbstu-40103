@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.panel {
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.entity-form,
+.participant-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.entity-form label,
+.participant-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.entity-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.entity-card {
+  width: 240px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.entity-names {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.hidden-submit {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  border: 0;
+}
