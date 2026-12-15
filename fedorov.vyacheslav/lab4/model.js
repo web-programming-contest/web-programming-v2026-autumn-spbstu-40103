@@ -1,9 +1,14 @@
 export class Event {
-  constructor(id, title, date, participants = []) {
+  constructor(id, title, participants, date) {
     this.id = id;
     this.title = title;
-    this.date = date;
-    this.participants = [...participants];
+    if (Array.isArray(participants)) {
+      this.participants = [...participants];
+      this.date = date;
+    } else {
+      this.participants = [];
+      this.date = participants;
+    }
   }
 
   addParticipant(name) {

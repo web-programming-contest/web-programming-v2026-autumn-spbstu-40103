@@ -9,7 +9,7 @@ function loadEvents() {
   }
   const data = JSON.parse(raw);
   return data.map(
-    (item) => new Event(item.id, item.title, item.date, item.participants),
+    (item) => new Event(item.id, item.title, item.participants, item.date),
   );
 }
 
@@ -97,7 +97,7 @@ entityForm.addEventListener('submit', (event) => {
   const date = data.get('date');
 
   asyncAction(() => {
-    events.push(new Event(id, title, date, []));
+    events.push(new Event(id, title, [], date));
     saveEvents(events);
     render();
     entityForm.reset();
