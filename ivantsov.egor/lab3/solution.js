@@ -6,10 +6,9 @@ export function sortByFrequency(arr) {
   }
 
   return arr
-    .map((value, index) => ({ value, index }))
+    .map((value, index) => ({value, index}))
     .sort(
-      (a, b) =>
-        counts.get(b.value) - counts.get(a.value) || a.index - b.index,
+      (a, b) => counts.get(b.value) - counts.get(a.value) || a.index - b.index,
     )
-    .map(({ value }) => value);
+    .map(({value}) => value);
 }
