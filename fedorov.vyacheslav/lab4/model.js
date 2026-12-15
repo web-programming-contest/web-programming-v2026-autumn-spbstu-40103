@@ -31,7 +31,7 @@ export class Event {
   }
 }
 
-export function groupByDate(events) {
+export function groupEventsByDate(events) {
   const groups = {};
   for (const event of events) {
     if (!groups[event.date]) {
