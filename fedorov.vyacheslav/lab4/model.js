@@ -2,28 +2,19 @@ export class Event {
   constructor(id, title, participants, date) {
     this.id = id;
     this.title = title;
-    if (Array.isArray(participants)) {
-      this.participants = [...participants];
-      this.date = date;
-    } else {
-      this.participants = [];
-      this.date = participants;
-    }
+    this.participants = participants;
+    this.date = date;
   }
 
   addParticipant(name) {
-    if (!this.participants.includes(name)) {
-      this.participants.push(name);
-    }
-    return this;
+    this.participants.push(name);
   }
 
   removeParticipant(name) {
     const index = this.participants.indexOf(name);
-    if (index !== -1) {
+    if (index >= 0) {
       this.participants.splice(index, 1);
     }
-    return this;
   }
 
   get participantCount() {
@@ -32,45 +23,54 @@ export class Event {
 }
 
 export function groupEventsByDate(events) {
-  const groups = {};
-  for (const event of events) {
-    if (!groups[event.date]) {
-      groups[event.date] = [];
+  const groupedEvents = new Map();
+  for (let i = 0; i < events.length; i++) {
+    if (!groupedEvents.has(events[i].date)) {
+      groupedEvents.set(events[i].date, []);
     }
-    groups[event.date].push(event);
+    groupedEvents.get(events[i].date).push(events[i]);
   }
-  return groups;
+  return groupedEvents;
 }
 
-export function uniqueParticipants(events) {
-  const names = new Set();
-  for (const event of events) {
-    for (const name of event.participants) {
-      names.add(name);
+export function groupEventsByParticipantCount(events) {
+  const groupedEvents = new Map();
+  for (let i = 0; i < events.length; i++) {
+    if (!groupedEvents.has(events[i].participants.length)) {
+      groupedEvents.set(events[i].participants.length, []);
+    }
+    groupedEvents.get(events[i].participants.length).push(events[i]);
+  }
+  return groupedEvents;
+}
+
+export function getUniqueParticipants(events) {
+  const uniqueParticipants = new Set();
+  for (let i = 0; i < events.length; i++) {
+    const eventParticipants = events[i].participants;
+    for (let j = 0; j < eventParticipants.length; j++) {
+      uniqueParticipants.add(eventParticipants[j]);
     }
   }
-  return [...names];
+  return uniqueParticipants;
 }
 
-export function groupByParticipantCount(events) {
-  const groups = {};
-  for (const event of events) {
-    const count = event.participantCount;
-    if (!groups[count]) {
-      groups[count] = [];
+export function findEventsByParticipant(events, name) {
+  const foundEvents = [];
+  for (let i = 0; i < events.length; i++) {
+    if (events[i].participants.includes(name)) {
+      foundEvents.push(events[i]);
     }
-    groups[count].push(event);
   }
-  return groups;
+  return foundEvents;
 }
 
-export function eventsWithParticipant(events, name) {
-  return events.filter((event) => event.participants.includes(name));
-}
-
-export function eventsInMonth(events, month) {
-  return events.filter((event) => {
-    const date = new Date(event.date);
-    return date.getMonth() + 1 === Number(month);
-  });
+export function findEventsByMonth(events, month) {
+  const foundEvents = [];
+  for (let i = 0; i < events.length; i++) {
+    if (new Date(events[i].date).getMonth() + 1 === Number(month)) {
+      foundEvents.push(events[i]);
+    }
+  }
+  return foundEvents;
 }
