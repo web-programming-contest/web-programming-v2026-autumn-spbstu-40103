@@ -1,0 +1,218 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #f3f6fb;
+  color: #20283a;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page {
+  width: min(100% - 32px, 960px);
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+.page-header {
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #5368c5;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: clamp(32px, 6vw, 48px);
+}
+
+.page-header > p:last-child {
+  margin: 0;
+  color: #657087;
+  line-height: 1.5;
+}
+
+.game-form {
+  display: grid;
+  grid-template-columns: 1fr 180px auto;
+  align-items: end;
+  gap: 12px;
+  padding: 20px;
+  border: 1px solid #e0e5ef;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(34 48 78 / 0.06);
+}
+
+.game-form label {
+  grid-row: 1;
+  color: #536078;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.game-form input {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid #cfd6e4;
+  border-radius: 8px;
+  color: #20283a;
+}
+
+.game-form label:nth-of-type(2) {
+  grid-column: 2;
+}
+
+.game-form input[name='title'] {
+  grid-column: 1;
+}
+
+.game-form input[name='releaseYear'] {
+  grid-column: 2;
+}
+
+button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #5368c5;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4055ae;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #aebafa;
+  outline-offset: 2px;
+}
+
+.game-form .primary-button {
+  grid-column: 3;
+  grid-row: 2;
+  white-space: nowrap;
+}
+
+.status-message {
+  min-height: 24px;
+  margin: 14px 2px;
+  color: #5368c5;
+}
+
+.game-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 16px;
+}
+
+.game-card {
+  padding: 20px;
+  border: 1px solid #e0e5ef;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(34 48 78 / 0.05);
+}
+
+.game-card h2 {
+  margin: 0 0 8px;
+  overflow-wrap: anywhere;
+}
+
+.game-year {
+  margin: 0 0 18px;
+  color: #657087;
+}
+
+.game-card h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.platform-list {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.platform-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.platform-item button {
+  padding: 6px 9px;
+  background: #e9edfa;
+  color: #4055ae;
+  font-size: 13px;
+}
+
+.platform-controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.platform-input {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 10px;
+  border: 1px solid #cfd6e4;
+  border-radius: 8px;
+}
+
+.delete-button {
+  background: #f7e9eb;
+  color: #a43e4b;
+}
+
+.delete-button:hover {
+  background: #f1dadd;
+}
+
+.empty-message {
+  color: #657087;
+}
+
+@media (width <= 640px) {
+  .page {
+    padding: 28px 0;
+  }
+
+  .game-form {
+    grid-template-columns: 1fr;
+  }
+
+  .game-form label,
+  .game-form label:nth-of-type(2),
+  .game-form input[name='title'],
+  .game-form input[name='releaseYear'],
+  .game-form .primary-button {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .platform-controls {
+    flex-direction: column;
+  }
+}
