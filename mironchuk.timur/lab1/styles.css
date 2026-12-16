@@ -1,0 +1,20 @@
+.flag {
+  position: relative;
+  box-sizing: border-box;
+  width: 450px;
+  max-width: 100%;
+  aspect-ratio: 3 / 2;
+  background-color: white;
+  border: 1px solid black;
+}
+
+.circle {
+  position: absolute;
+  width: 40%;
+  aspect-ratio: 1 / 1;
+  background-color: #bc002d;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
